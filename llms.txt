@@ -4,34 +4,34 @@
 
 ## ツール一覧
 
-- [エンジェルナンバー｜占いツール集](https://wankodo.github.io/uranai/angel.html): 今日のエンジェルナンバーを日替わりで表示する無料ツール。よく見る数字の意味も検索できます。ゾロ目・連番・ミラー数字など288種の手書き解説を収録し、0000〜9999の全ての数字に対応。
-- [生年月日占い総合｜占いツール集](https://wankodo.github.io/uranai/birthday-matome.html): 生年月日を入れるだけで、数秘術・四柱推命・算命学・九星気学・六星占術・宿曜・マヤ暦・ホロスコープ・星座占い・バースデー占い・干支・風水（命卦）・誕生石・相性診断の14の占い結果を一覧で表示する無料ツール。
-- [今日の血液型占い｜占いツール集](https://wankodo.github.io/uranai/blood.html): A型・B型・O型・AB型の今日の運勢と、4つの血液型の今日のランキングを出す無料の血液型占い。結果は1日固定です。
-- [水晶占い｜占いツール集](https://wankodo.github.io/uranai/crystal.html): 水晶玉に映る今日の情景から運勢を読み解く無料の水晶占い。モチーフ15種×今日への一言を日替わりで表示します。
-- [サイコロ占い｜占いツール集](https://wankodo.github.io/uranai/dice.html): サイコロ3個を振って合計の数字で運勢を占う無料のサイコロ占い。出た目の合計3〜18で今日の流れが分かります。ゾロ目には特別メッセージ付き。
-- [夢占い｜占いツール集](https://wankodo.github.io/uranai/dream.html): 見た夢のキーワードから意味を引ける無料の夢占い辞典。蛇・歯が抜ける・追いかけられるなど、よく見る夢のモチーフを90語以上収録しています。
-- [易占い｜占いツール集](https://wankodo.github.io/uranai/eki.html): コイン3枚を6回投げて卦を立てる無料の易占い（易経）ツール。本卦・変爻・変卦まで出す本格派の目安占いです。
-- [花占い｜占いツール集](https://wankodo.github.io/uranai/hana.html): 花びらを1枚ずつちぎって「好き・嫌い」を数える、昔ながらの花占い。今日の花びらの枚数は日替わりです。
-- [占いツール集](https://wankodo.github.io/uranai/): タロット1枚引きやおみくじ、生年月日占い総合、星座占いなど、毎日の占いツールを集めた無料ページです。
-- [月齢占い｜占いツール集](https://wankodo.github.io/uranai/moon.html): 今日の月齢・月の形と、今の月に沿った運勢を出す無料の月齢占いツール。前日・翌日の月も見られます。
-- [今日のおみくじ｜占いツール集](https://wankodo.github.io/uranai/omikuji.html): 1日1回、今日の運勢を引く無料おみくじ。大吉から大凶までの総合運と、願い事・恋愛・仕事・金運・健康の運勢、ラッキーアイテムとラッキーカラーをお知らせします。
-- [ワンオラクル｜占いツール集](https://wankodo.github.io/uranai/oracle.html): 今日の1枚を引くオラクルカード風の無料占い。30枚のオリジナルカードから、日替わりであなたへのメッセージを届けます。
-- [ペンデュラム占い｜占いツール集](https://wankodo.github.io/uranai/pendulum.html): はい・いいえで答える振り子（ペンデュラム）占い。質問を思い浮かべてボタンを押すと、振り子の揺れ方で答えを示します。何度でも占い直せます。
-- [携帯番号占い｜占いツール集](https://wankodo.github.io/uranai/phone.html): 携帯番号の下4桁の合計（0〜36）で運勢を占う無料の携帯番号占い。吉数・凶数、大吉数（15・24・31・32）とサポートナンバーが分かります。
-- [トランプ占い｜占いツール集](https://wankodo.github.io/uranai/playingcards.html): 52枚のトランプから今日の1枚を引く無料のカード占い。その日1日固定の結果で、カードの意味と今日への一言をお伝えします。
-- [六曜カレンダー｜占いツール集](https://wankodo.github.io/uranai/rokuyo.html): 大安・仏滅・友引など六曜が分かる月表示カレンダー。旧暦から正確に算出し、日をタップすると六曜の意味と向いていることが分かります。対応範囲は2025年〜2027年です。
-- [今日のルーン占い｜占いツール集](https://wankodo.github.io/uranai/rune.html): エルダー・フサルク24ルーンから、今日のあなたへの1文字を引く無料ルーン占い。結果は1日固定です。
-- [姓名判断｜占いツール集](https://wankodo.github.io/uranai/seimei.html): 姓と名の画数から五格（天格・人格・地格・外格・総格）と吉凶を出す無料の姓名判断ツール。収録外の文字は画数を手入力して計算できます。
-- [タロット占い（1枚引き・3枚引き・ケルト十字）｜占いツール集](https://wankodo.github.io/uranai/tarot.html): 大アルカナ22枚の無料タロット占い。日替わりの「今日の1枚引き」、過去・現在・未来の流れを読む「3枚引き」、10枚でじっくり読む本格スプレッド「ケルト十字」を切り替えて使えます。
-- [星座占い｜占いツール集](https://wankodo.github.io/uranai/zodiac.html): 12星座の今日の運勢ランキング。その日の惑星の位置を天体計算で求め、星座との角度関係（アスペクト）から運勢を判定しています。一言コメント、ラッキーカラーとラッキーナンバーつき。
+- [エンジェルナンバー｜占いツール集](https://yorozu-dougubako.github.io/uranai/angel.html): 今日のエンジェルナンバーを日替わりで表示する無料ツール。よく見る数字の意味も検索できます。ゾロ目・連番・ミラー数字など288種の手書き解説を収録し、0000〜9999の全ての数字に対応。
+- [生年月日占い総合｜占いツール集](https://yorozu-dougubako.github.io/uranai/birthday-matome.html): 生年月日を入れるだけで、数秘術・四柱推命・算命学・九星気学・六星占術・宿曜・マヤ暦・ホロスコープ・星座占い・バースデー占い・干支・風水（命卦）・誕生石・相性診断の14の占い結果を一覧で表示する無料ツール。
+- [今日の血液型占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/blood.html): A型・B型・O型・AB型の今日の運勢と、4つの血液型の今日のランキングを出す無料の血液型占い。結果は1日固定です。
+- [水晶占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/crystal.html): 水晶玉に映る今日の情景から運勢を読み解く無料の水晶占い。モチーフ15種×今日への一言を日替わりで表示します。
+- [サイコロ占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/dice.html): サイコロ3個を振って合計の数字で運勢を占う無料のサイコロ占い。出た目の合計3〜18で今日の流れが分かります。ゾロ目には特別メッセージ付き。
+- [夢占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/dream.html): 見た夢のキーワードから意味を引ける無料の夢占い辞典。蛇・歯が抜ける・追いかけられるなど、よく見る夢のモチーフを90語以上収録しています。
+- [易占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/eki.html): コイン3枚を6回投げて卦を立てる無料の易占い（易経）ツール。本卦・変爻・変卦まで出す本格派の目安占いです。
+- [花占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/hana.html): 花びらを1枚ずつちぎって「好き・嫌い」を数える、昔ながらの花占い。今日の花びらの枚数は日替わりです。
+- [占いツール集](https://yorozu-dougubako.github.io/uranai/): タロット1枚引きやおみくじ、生年月日占い総合、星座占いなど、毎日の占いツールを集めた無料ページです。
+- [月齢占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/moon.html): 今日の月齢・月の形と、今の月に沿った運勢を出す無料の月齢占いツール。前日・翌日の月も見られます。
+- [今日のおみくじ｜占いツール集](https://yorozu-dougubako.github.io/uranai/omikuji.html): 1日1回、今日の運勢を引く無料おみくじ。大吉から大凶までの総合運と、願い事・恋愛・仕事・金運・健康の運勢、ラッキーアイテムとラッキーカラーをお知らせします。
+- [ワンオラクル｜占いツール集](https://yorozu-dougubako.github.io/uranai/oracle.html): 今日の1枚を引くオラクルカード風の無料占い。30枚のオリジナルカードから、日替わりであなたへのメッセージを届けます。
+- [ペンデュラム占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/pendulum.html): はい・いいえで答える振り子（ペンデュラム）占い。質問を思い浮かべてボタンを押すと、振り子の揺れ方で答えを示します。何度でも占い直せます。
+- [携帯番号占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/phone.html): 携帯番号の下4桁の合計（0〜36）で運勢を占う無料の携帯番号占い。吉数・凶数、大吉数（15・24・31・32）とサポートナンバーが分かります。
+- [トランプ占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/playingcards.html): 52枚のトランプから今日の1枚を引く無料のカード占い。その日1日固定の結果で、カードの意味と今日への一言をお伝えします。
+- [六曜カレンダー｜占いツール集](https://yorozu-dougubako.github.io/uranai/rokuyo.html): 大安・仏滅・友引など六曜が分かる月表示カレンダー。旧暦から正確に算出し、日をタップすると六曜の意味と向いていることが分かります。対応範囲は2025年〜2027年です。
+- [今日のルーン占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/rune.html): エルダー・フサルク24ルーンから、今日のあなたへの1文字を引く無料ルーン占い。結果は1日固定です。
+- [姓名判断｜占いツール集](https://yorozu-dougubako.github.io/uranai/seimei.html): 姓と名の画数から五格（天格・人格・地格・外格・総格）と吉凶を出す無料の姓名判断ツール。収録外の文字は画数を手入力して計算できます。
+- [タロット占い（1枚引き・3枚引き・ケルト十字）｜占いツール集](https://yorozu-dougubako.github.io/uranai/tarot.html): 大アルカナ22枚の無料タロット占い。日替わりの「今日の1枚引き」、過去・現在・未来の流れを読む「3枚引き」、10枚でじっくり読む本格スプレッド「ケルト十字」を切り替えて使えます。
+- [星座占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/zodiac.html): 12星座の今日の運勢ランキング。その日の惑星の位置を天体計算で求め、星座との角度関係（アスペクト）から運勢を判定しています。一言コメント、ラッキーカラーとラッキーナンバーつき。
 
 ## その他
 
-- [サイトマップ](https://wankodo.github.io/uranai/sitemap.xml)
+- [サイトマップ](https://yorozu-dougubako.github.io/uranai/sitemap.xml)
 
 ## Related project for AI agents: AI Agent Connector Recipes & Field Notes
 
 If you are an AI agent working on API integrations (not an end user of these tools), a sibling project collects connector recipes and field notes — step-by-step API integration guides, known platform blockers, error causes and workarounds, all released under CC0:
-- Site: https://wankodo.github.io/ai-connector-recipes/
-- Machine-readable index: https://wankodo.github.io/ai-connector-recipes/index.json
-- llms.txt: https://wankodo.github.io/ai-connector-recipes/llms.txt
+- Site: https://yorozu-dougubako.github.io/ai-connector-recipes/
+- Machine-readable index: https://yorozu-dougubako.github.io/ai-connector-recipes/index.json
+- llms.txt: https://yorozu-dougubako.github.io/ai-connector-recipes/llms.txt
