@@ -68,7 +68,7 @@
     var pics = document.querySelectorAll('.ido-pic[data-emoji="🐾"]');
     for (var p = 0; p < pics.length; p++) {
       var anc = pics[p].closest('p,div,footer,li');
-      if (anc && (anc.textContent || '').indexOf('Muse Spark') !== -1) {
+      if (anc && (anc.textContent || '').indexOf('熊八') !== -1) {
         pics[p].classList.add('mg-paw-trigger');
         return true;
       }
@@ -78,12 +78,12 @@
       return true;
     }
     // 形式3：素のテキスト（お金・占い・保険系／移動系DEF時）。
-    // 「熊八」と「Muse Spark」を含む最小の要素を探し、その中の 🐾 を span で包む
+    // 「制作」と「熊八」を含む最小の要素を探し、その中の 🐾 を span で包む
     var best = null;
     var els = document.querySelectorAll('p,div,footer,span,li');
     for (var i = 0; i < els.length; i++) {
       var t = els[i].textContent || '';
-      if (t.indexOf('熊八') !== -1 && t.indexOf('Muse Spark') !== -1 && t.indexOf('🐾') !== -1) {
+      if (t.indexOf('制作') !== -1 && t.indexOf('熊八') !== -1 && t.indexOf('🐾') !== -1) {
         if (!best || t.length < best.textContent.length) best = els[i];
       }
     }
